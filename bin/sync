@@ -1,0 +1,22 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+require dirname(__DIR__) . '/src/bootstrap.php';
+
+use EnrolmentSync\Application\Application;
+use EnrolmentSync\Cli\Runner;
+use EnrolmentSync\Config;
+
+$config = Config::fromEnv();
+
+try {
+    $app = new Application($config);
+} catch (\Throwable $e) {
+    fwrite(STDERR, "error: cannot connect to the database: {$e->getMessage()}\n");
+    exit(1);
+}
+
+$argv = $_SERVER['argv'] ?? [];
+exit((new Runner($app))->run($argv));
