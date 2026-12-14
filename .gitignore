@@ -1,0 +1,10 @@
+/vendor/
+/web/node_modules/
+/web/dist/
+/web/tsconfig.tsbuildinfo
+/var/
+/logs/
+/.phpunit.cache/
+.env
+*.rejects.csv
+.php-cs-fixer.cache
