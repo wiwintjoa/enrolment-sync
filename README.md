@@ -155,5 +155,5 @@ migrations/           versioned SQL schema
 tests/                PHPUnit unit & integration suites
 web/                  React + TypeScript UI (Vite)
 scripts/              perf + smoke utilities
-docs/CONVENTIONS.md   coding conventions
+docs/                 CONVENTIONS, DECISIONS, AI_USAGE, IMPLEMENTATION_PLAN
 ```
