@@ -5,6 +5,11 @@ Loads SIS enrolment CSV exports into PostgreSQL through a **web UI**, a **CLI** 
 
 Flow: **Upload → Stream-parse → Validate → Staged diff preview → Explicit apply → Result / rejects**
 
+**Documentation:** [`docs/SOLUTION.md`](docs/SOLUTION.md) is the short summary of key
+decisions and how AI tools were used; [`docs/DECISIONS.md`](docs/DECISIONS.md) is the full
+item-by-item rationale; [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md) is the
+original plan this build follows.
+
 ## Architecture
 
 A modular monolith. One PHP application, one import core, four thin adapters.
@@ -155,5 +160,5 @@ migrations/           versioned SQL schema
 tests/                PHPUnit unit & integration suites
 web/                  React + TypeScript UI (Vite)
 scripts/              perf + smoke utilities
-docs/                 CONVENTIONS, DECISIONS, IMPLEMENTATION_PLAN
+docs/                 CONVENTIONS, DECISIONS, IMPLEMENTATION_PLAN, SOLUTION
 ```
